@@ -8,10 +8,15 @@ This is the public home for Grand Nexus downloads, installation guides and relea
 
 | Expansion | Version | Features | Availability |
 |---|---|---|---|
-| **Criminal Empire** | 0.1.2 | Nine additional estate listings, rebalanced in-game contract rewards and an independent installer | Public download pending |
-| **Living Los Santos** | 0.1.3 | 22 additional apartment units, nine optional purchasable starter homes and an Install / Repair tool | Public download pending |
+| **Criminal Empire** | 0.1.2 | Nine additional estate listings, rebalanced in-game contract rewards and an independent installer | [Download ZIP](https://github.com/calebwelte6-dot/grand-nexus-releases/raw/main/downloads/Grand_Nexus_Criminal_Empire_v0.1.2.zip) |
+| **Living Los Santos** | 0.1.3 | 22 additional apartment units, nine optional purchasable starter homes and an Install / Repair tool | [Download ZIP](https://github.com/calebwelte6-dot/grand-nexus-releases/raw/main/downloads/Grand_Nexus_Living_Los_Santos_v0.1.3.zip) |
 
-Both exact Windows installer candidates passed our owner's 20-check combined regression test on one GTA V Legacy / Los Santos RED installation. Compatibility with every game or LSR version has not been established.
+Both published Windows installers passed our owner's 20-check combined regression test on one GTA V Legacy / Los Santos RED installation. Compatibility with every game or LSR version has not been established.
+
+## Download integrity (SHA-256)
+
+- Criminal Empire v0.1.2: `c15491410ebd4a21a8f8aa17d2d3c78ce7193d97ef3bdbf9e3ac61f5cca57ac4`
+- Living Los Santos v0.1.3: `0b580d0cd5d95e52a4251a234215dcf9027db0ee9a92573f4c84154fd2e5990f`
 
 ## Requirements
 
@@ -22,9 +27,9 @@ Both exact Windows installer candidates passed our owner's 20-check combined reg
 
 ## Installation
 
-When approved packages become available, download the intended version from this repository, extract its named folder outside GTA V, and run `INSTALL.cmd`. Select the active LSR configuration and review the installation summary. Close GTA V and RAGE Plugin Hook before making changes.
+Download the intended version from this repository, extract its named folder outside GTA V, and run `INSTALL.cmd`. Select the active LSR configuration and review the installation summary. Close GTA V and RAGE Plugin Hook before making changes.
 
-The independent installers generate additive XML locally using each player's existing LSR installation. They do not contain the LSR executable, source code, original XML records or game assets. Public download availability is pending confirmation of external distribution permission.
+The independent installers generate additive XML locally using each player's existing LSR installation. They do not contain the LSR executable, source code, original XML records or game assets. The studio owner confirmed external distribution permission before publication.
 
 ## Support and attribution
 
