@@ -8,8 +8,8 @@ This is the public home for Grand Nexus downloads, installation guides and relea
 
 | Expansion | Version | Features | Availability |
 |---|---|---|---|
-| **Criminal Empire** | 0.1.2 | Nine additional estate listings, rebalanced in-game contract rewards and an independent installer | [Download ZIP](https://github.com/calebwelte6-dot/grand-nexus-releases/raw/main/downloads/Grand_Nexus_Criminal_Empire_v0.1.2.zip) |
-| **Living Los Santos** | 0.1.3 | 22 additional apartment units, nine optional purchasable starter homes and an Install / Repair tool | [Download ZIP](https://github.com/calebwelte6-dot/grand-nexus-releases/raw/main/downloads/Grand_Nexus_Living_Los_Santos_v0.1.3.zip) |
+| **Criminal Empire** | 0.1.2 | Nine additional estate listings, rebalanced in-game contract rewards and an independent installer | [Download ZIP](https://github.com/GrandNexusStudio/grand-nexus-releases/raw/main/downloads/Grand_Nexus_Criminal_Empire_v0.1.2.zip) |
+| **Living Los Santos** | 0.1.3 | 22 additional apartment units, nine optional purchasable starter homes and an Install / Repair tool | [Download ZIP](https://github.com/GrandNexusStudio/grand-nexus-releases/raw/main/downloads/Grand_Nexus_Living_Los_Santos_v0.1.3.zip) |
 
 Both published Windows installers passed our owner's 20-check combined regression test on one GTA V Legacy / Los Santos RED installation. Compatibility with every game or LSR version has not been established.
 
